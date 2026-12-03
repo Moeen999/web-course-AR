@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Search Methods</title>
+</head>
+<body>
+    
+
+
+    <h1>Hey today i am learning about the JS search methods</h1>
+
+    <script>
+
+
+// const namesArr = ["asad", "raouf", "rameez", "moeen"];
+
+        const newArr = [
+            { name: "asad", age: 20 },
+            { name: "raouf", age: 21 },
+            { name: "rameez", age: 22 },
+            { name: "moeen", age: 23 }
+        ];
+
+// const namesArr = [
+//   { names: ["asad", "raouf", "rameez", "moeen"] }
+// ];
+//  indexOf
+
+// console.log(  namesArr.indexOf("asad"))
+// // includes 
+// console.log( namesArr.includes("raouf"))
+
+// for (const element of namesArr) {
+//     console.log(element)
+// }
+
+
+// namesArr.forEach(element => {
+//     console.log(element)
+// });
+
+// namesArr.map((element) => {
+//     console.log(element)
+// })
+
+
+// newArr.filter((element) => {
+//     if (element.age > 21) {
+//         console.log(element)
+//     }
+// })
+
+
+const testObj = {
+    names:"Moeen",
+    age: 23,
+    gender:"male",
+    isActive: true
+}
+
+// lets pass this object as a prop to the object.keys method to get the keys of the object
+const keys = Object.keys(testObj)
+const {names,age ,gender,isActive} = keys;
+
+    </script>
+
+</body>
+</html>
