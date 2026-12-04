@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Sets | JS Day 15</title>
+</head>
+<body>
+
+
+    <h1>Hi today i am learning about JS Sets/Maps/DOM Intro</h1>
+
+    <script>
+
+
+
+        // const namesArr = ["Alice", "Bob", "Charlie","Charlie"];
+
+        const mySet = new Set();
+        mySet.add("Alice");
+        mySet.add("Bob");
+        mySet.add("Charlie");
+        mySet.add("Charlie"); // Duplicate value, will not be added
+        // console.log(mySet.size)
+
+
+        const values = [1,2,3,5,6,7,8,8,75,4,3,4,3];
+        const newSet = new Set(values)
+        // console.log(newSet.size)
+
+
+
+        // Map
+
+        const myMap = new Map();
+
+        myMap.set("apple",500)
+        myMap.set("banana",500)
+        myMap.set("orange",500)
+        myMap.set("orange",500)
+
+        // console.log(myMap.size)
+
+
+
+        // JS math method
+
+        const rndmVal = Math.floor(Math.random() * 100) + 1000;
+        console.log(rndmVal)
+
+        // Regex 
+        const testString = "Hello, nigga my name is John Doe. I am 30 years old.";
+        // search for a global g letter
+        const regex = /g/g;
+        // console.log(testString.match(regex));
+
+
+        // DOM API ---> DOM document obj model -----> events for tomorrrow lecture
+    </script>
+    
+</body>
+</html>
