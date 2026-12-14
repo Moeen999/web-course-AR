@@ -1,0 +1,25 @@
+
+
+
+{
+    "news": [
+        {
+            "id": 1,
+            "title": "Breaking News: New Technology Emerges",
+            "content": "A new technology has emerged that promises to revolutionize the industry.",
+            "date": "2024-06-01"
+        },
+        {
+            "id": 2,
+            "title": "Market Update: Stocks on the Rise",
+            "content": "The stock market has seen a significant rise in the past week.",
+            "date": "2024-06-02"
+        },
+        {
+            "id": 3,
+            "title": "Health Alert: New Guidelines Released",
+            "content": "New health guidelines have been released to improve public safety.",
+            "date": "2024-06-03"
+        }
+    ]
+}
