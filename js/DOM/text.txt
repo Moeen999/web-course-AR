@@ -1,0 +1,1 @@
+here will go the dummy text which will be fetched with th ehelp of async/await in the JS file and will be shown on the broswer UI.
